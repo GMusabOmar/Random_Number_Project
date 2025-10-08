@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\K.P._M\\Visual Studio\\C# Core\\RandomNumberProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{581948EA-C098-4530-98D8-B1EF4DDDAF27}|RandomNumberProject\\RandomNumberProject.vcxproj|C:\\Users\\K.P._M\\Visual Studio\\C# Core\\RandomNumberProject\\RandomNumberProject\\RandomNumber.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{581948EA-C098-4530-98D8-B1EF4DDDAF27}|RandomNumberProject\\RandomNumberProject.vcxproj|solutionrelative:RandomNumberProject\\RandomNumber.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RandomNumber.cpp",
+              "DocumentMoniker": "C:\\Users\\K.P._M\\Visual Studio\\C# Core\\RandomNumberProject\\RandomNumberProject\\RandomNumber.cpp",
+              "RelativeDocumentMoniker": "RandomNumberProject\\RandomNumber.cpp",
+              "ToolTip": "C:\\Users\\K.P._M\\Visual Studio\\C# Core\\RandomNumberProject\\RandomNumberProject\\RandomNumber.cpp",
+              "RelativeToolTip": "RandomNumberProject\\RandomNumber.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-08T10:37:36.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
